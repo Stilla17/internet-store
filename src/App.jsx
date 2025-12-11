@@ -1,18 +1,32 @@
 import React from 'react'
-import Card from './Components/Card/Card'
-import watch from './assets/2272131 1.png';
+import Rece from './Components/recemenddens.jsx';
+import Big_img from './assets/Frame 2357.jpg';
+import Header from './Components/header.jsx';
+
+
 const App = () => {
   return (
-    <div className='flex'>
-      <Card className={"bg-red-400 text-white"} img={watch} title={"Apple iPhone 13 Pro Max 256 ГБ серый"} />
-      <Card img={watch} title={"Apple iPhone 13 Pro Max 256 ГБ серый"} />
-      <Card img={watch} title={"Apple iPhone 13 Pro Max 256 ГБ серый"} />
-      <Card img={watch} title={"Apple iPhone 13 Pro Max 256 ГБ серый"} />
-      <Card img={watch} title={"Apple iPhone 13 Pro Max 256 ГБ серый"} >
-        <button className='bg-green-300 p-2 rounded-md'>More Info</button>
-      </Card>
+    <>
+      <h2>Наша цель - создать фантастический <br/> сервис для всех потребителей</h2>
+      <div style={{display:"flex",gap:"50px"}}>
+        <Rece bigtext="5" title="Lorem ipsum dolor sit amet consectetur. Rhoncus risus nunc a pharetra viverra enim nunc. "/>
+        <Rece bigtext="30" title="Lorem ipsum dolor sit amet consectetur. Rhoncus risus nunc a pharetra viverra enim nunc. "/>
+        <Rece bigtext="300" title="Lorem ipsum dolor sit amet consectetur. Rhoncus risus nunc a pharetra viverra enim nunc. "/>
+        <Rece bigtext="8" title="Lorem ipsum dolor sit amet consectetur. Rhoncus risus nunc a pharetra viverra enim nunc. "/>
+      </div>
 
-    </div>
+      <img src={Big_img} alt="" style={{margin:"auto",width:"1200px",marginTop:"70px"}}/>
+
+      <hr />
+
+      <Header/>
+
+      <div style={{display:"flex",gap:"50px",}}>
+        <img src="src/assets/Banner-Normal.jpg" alt="" style={{width:"60%"}}/>
+
+        <img src="src/assets/Banner-Small.jpg" alt=""  style={{width:"30%"}}/>
+      </div>
+    </>
   )
 }
 
